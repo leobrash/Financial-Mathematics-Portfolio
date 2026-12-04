@@ -30,11 +30,11 @@
     - Effective Duration ($\tau_{\text{eff}}$):
         - If $r$ is annually compounded then we use:
 
-          $$\tau_{\text{eff}} = \frac{\tau}{1+r}$$
+          $$\tau_{\text{eff}} = \frac{\tau}{1+r}.$$
 
         - If $r$ is continuously compounded:
 
-          $$\tau = \tau_{\text{eff}}$$
+          $$\\tau_{\text{eff}} = tau. $$
 
     - Convexity ($c$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
 
