@@ -4,24 +4,24 @@
 
 ## Summary
 
-- Immunisation:
+- Immunization:
     - The structuring of cash-flows in ways to minimise risk. Known as hedging in investment banking.
     - NPV depends on $r$ so NPV for a sequence of cashflows is a function of $r$: $NPV(r)$.
-    - Zero-order Immunisation: A sequence of cash flows is said to be immune to zero order if $NPV(r_0)=0$ where $r_0$ is the prevailing interest rate.
-    - 1st-order Immunisation:
+    - Zero-order Immunization: A sequence of cash flows is said to be immune to zero order if $NPV(r_0)=0$ where $r_0$ is the prevailing interest rate.
+    - 1st-order Immunization:
         - A sequence of cash flows is said to be immune to first order if $NPV(r_0)=0$ and $NPV'(r_0)=0$ where $r_0$ is the prevailing interest rate.
-        - 1st-order immunisation is independent of what rate we use. So a sequence of cashflows are 1st-order immune for a continuously compounded interest rate iff they are 1st-order immune for the annual compounded rate or any other rate.
-    - Reddington Immunisation:
-        - A sequence of cash flows is said to be Reddington immunised if $NPV(r_0)=0$, $NPV'(r_0)=0$, and $NPV''(r_0)\geq 0$ where $r_0$ is the prevailing interest rate.
-        - Reddington immunisation is independent of what rates we use. So a sequence of cashflows are Reddington immune for a continuously compounded interest rate iff they are Reddington immune for the annual compounded rate or any other rates.
+        - 1st-order immunization is independent of what rate we use. So a sequence of cashflows are 1st-order immune for a continuously compounded interest rate iff they are 1st-order immune for the annual compounded rate or any other rate.
+    - Reddington Immunization:
+        - A sequence of cash flows is said to be Reddington immunized if $NPV(r_0)=0$, $NPV'(r_0)=0$, and $NPV''(r_0)\geq 0$ where $r_0$ is the prevailing interest rate.
+        - Reddington immunization is independent of what rates we use. So a sequence of cashflows are Reddington immune for a continuously compounded interest rate iff they are Reddington immune for the annual compounded rate or any other rates.
 
-- Separating Assets and Liabilities:
-    - Positive cash flows are called assets and negative cash flows are called liabilities.
-    - Zero-order immune if $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate.
-    - 1st-order immune if $NPV_+(r_0)=NPV_-(r_0)$ and $NPV_+'(r_0)=NPV_-'(r_0)$ where $r_0$ is the prevailing interest rate.
-    - Reddington immune if $NPV_+(r_0)=NPV_-(r_0)$, $NPV_+'(r_0)=NPV_-'(r_0)$, and $NPV_+''(r_0)\geq NPV_-''(r_0)$ where $r_0$ is the prevailing interest rate.
+    - Separating Assets and Liabilities:
+        - Positive cash flows are called assets and negative cash flows are called liabilities.
+        - Zero-order immune if $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate.
+        - 1st-order immune if $NPV_+(r_0)=NPV_-(r_0)$ and $NPV_+'(r_0)=NPV_-'(r_0)$ where $r_0$ is the prevailing interest rate.
+        - Reddington immune if $NPV_+(r_0)=NPV_-(r_0)$, $NPV_+'(r_0)=NPV_-'(r_0)$, and $NPV_+''(r_0)\geq NPV_-''(r_0)$ where $r_0$ is the prevailing interest rate.
 
-- Duration ($\tau$): The duration of a sequence of positive cashflows is the weighted average of the payment times, weighted by the NPV of each cash flow.
+    - Duration ($\tau$): The duration of a sequence of positive cashflows is the weighted average of the payment times, weighted by the NPV of each cash flow.
 
   $$
   \tau = -\frac{NPV'(r_0)}{NPV(r_0)}
@@ -29,20 +29,20 @@
 
   where $r_0$ is the prevailing interest rate.
 
-- Effective Duration ($\tau_{\text{eff}}$):
-    - If $r$ is annually compounded then we use:
+    - Effective Duration ($\tau_{\text{eff}}$):
+        - If $r$ is annually compounded then we use:
 
       $$
       \tau_{\text{eff}} = \frac{\tau}{1+r}
       $$
 
-    - If $r$ is continuously compounded:
+        - If $r$ is continuously compounded:
 
       $$
       \tau = \tau_{\text{eff}}
       $$
 
-- Convexity ($C$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
+    - Convexity ($C$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
 
   $$
   C = \frac{NPV''(r_0)}{NPV(r_0)}
@@ -62,9 +62,7 @@ $$
 = 1000 - 998.79 = 1.21
 $$
 
-$NPV(r) \neq 0$, therefore not zero-order immunised.
-
-## My example
+$NPV(r) \neq 0$, therefore not zero-order immunized.
 
 ## Solved exercises
 
