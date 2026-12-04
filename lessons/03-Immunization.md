@@ -58,6 +58,47 @@ $NPV(r) \neq 0$, therefore not zero-order immunized.
 
 ### Exercise 3.2
 
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the
+
+- present value,
+- duration,
+- effective duration, and
+- convexity
+
+of the following cash-flow streams:
+
+**(a)** An investment that pays you £1,000 at the end of year 2 and £500 at the end of year 3.
+
+**(b)** A liability that requires you to pay £1,500 at the end of years 3 and 4.
+
+**(a)**
+
+$$
+PV = 1000e^{-0.04(2)} + 500e^{-0.04(3)} \approx £1367
+$$
+
+$$
+\tau = \frac{2(1000e^{-0.04(2)})+3(500e^{-0.04(3)})}{1367}
+$$
+
+$$
+\approx 2.32 \text{ years}
+$$
+
+$$
+\tau_{\text{eff}} = \tau
+$$
+
+Since the rate is continuously compounded.
+
+$$
+C = \frac{2^2(1000e^{-0.04(2)})+3^2(500e^{-0.04(3)})}{1367}
+$$
+
+$$
+\approx 5.62
+$$
+
 ### Exercise 3.5
 
 ## Spreadsheet
