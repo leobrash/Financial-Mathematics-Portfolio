@@ -77,7 +77,11 @@ $$PV = 1000e^{-0.04(2)} + 500e^{-0.04(3)} \approx £1367.$$
 
 $$\tau = \frac{2(1000e^{-0.04(2)})+3(500e^{-0.04(3)})}{1367} \approx 2.32 \text{ years.}$$
 
-$$\tau_{\text{eff}} = \tau$$ since the rate is continuously compounded.
+$$
+\tau_{\text{eff}} = \tau
+$$
+
+Since the rate is continuously compounded.
 
 $$c = \frac{2^2(1000e^{-0.04(2)})+3^2(500e^{-0.04(3)})}{1367} \approx 5.62.$$
 
