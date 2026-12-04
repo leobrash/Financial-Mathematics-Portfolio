@@ -82,7 +82,7 @@ $$
 $$
 
 $$
-\tau_{\text{eff}} = \tau \qquad \text{Since the rate is continuously compounded.}
+\tau_{\text{eff}} = \tau\qquad\text{Since the rate is continuously compounded.}
 $$
 
 $$
