@@ -85,6 +85,38 @@ Since the rate is continuously compounded.
 
 $$c = \frac{2^2(1000e^{-0.04(2)})+3^2(500e^{-0.04(3)})}{1367} \approx 5.62.$$
 
+**(b)**
+
+$$
+PV = 1500e^{-0.04(3)} + 1500e^{-0.04(4)}
+$$
+
+$$
+\approx £2608
+$$
+
+$$
+\tau = \frac{3(1500e^{-0.04(3)})+4(1500e^{-0.04(4)})}{2608}
+$$
+
+$$
+\approx 3.49 \text{ years}
+$$
+
+$$
+\tau_{\text{eff}} = \tau
+$$
+
+Since the rate is continuously compounded.
+
+$$
+c = \frac{3^2(1500e^{-0.04(3)})+4^2(1500e^{-0.04(4)})}{2608}
+$$
+
+$$
+\approx 12.43
+$$
+
 ### Exercise 3.5
 
 ## Spreadsheet
