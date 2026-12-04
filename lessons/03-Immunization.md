@@ -23,30 +23,22 @@
 
     - Duration ($\tau$): The duration of a sequence of positive cashflows is the weighted average of the payment times, weighted by the NPV of each cash flow.
 
-      $$
-      \tau = -\frac{NPV'(r_0)}{NPV(r_0)}
-      $$
+      $$\tau = -\frac{NPV'(r_0)}{NPV(r_0)}$$
 
       where $r_0$ is the prevailing interest rate.
 
     - Effective Duration ($\tau_{\text{eff}}$):
         - If $r$ is annually compounded then we use:
 
-          $$
-          \tau_{\text{eff}} = \frac{\tau}{1+r}
-          $$
+          $$\tau_{\text{eff}} = \frac{\tau}{1+r}$$
 
         - If $r$ is continuously compounded:
 
-          $$
-          \tau = \tau_{\text{eff}}
-          $$
+          $$\tau = \tau_{\text{eff}}$$
 
-    - Convexity ($C$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
+    - Convexity ($c$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
 
-      $$
-      C = \frac{NPV''(r_0)}{NPV(r_0)}
-      $$
+      $$c = \frac{NPV''(r_0)}{NPV(r_0)}$$
 
       where $r_0$ is the continuously compounded rate.
 
