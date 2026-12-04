@@ -107,6 +107,46 @@ $$
 
 ### Exercise 3.5
 
+Suppose that a company has assets that pay £2 million in 1 year’s time and £14 million in 2 years’ time and liabilities of £9 million due in 3 years’ and 4 years’ time. Assume the nominal interest rate is 7.54%.
+
+**(a)** Verify that the present value of the assets and liabilities of the company are equal (to 3 significant figures).
+
+**(b)** Approximately estimate the duration of the assets and liabilities. Is this sequence of cash-flows first-order immunised? What would happen to this company if rates unpredictably varied a bit.
+
+**(c)** Determine the profit or loss, expressed as a present value, that the fund would make on its total assets and liabilities if the interest rate increased to 8%.
+
+**(a)**
+
+$$
+V_A = 2\left(\frac{1}{1+0.0754}\right) + 14\left(\frac{1}{1+0.0754}\right)^2 \approx £13.9 \text{ million}.
+$$
+
+$$
+V_L = 9\left(\frac{1}{1+0.0754}\right)^3 + 9\left(\frac{1}{1+0.0754}\right)^4 \approx £13.9 \text{ million}.
+$$
+
+**(b)**
+
+The assets have duration $\leq 2$ years and the liabilities have duration $\geq 3$ years.
+
+Therefore, this sequence of cash flows is not first-order immunized.
+
+If interest rates increase net profits increase and vice versa.
+
+**(c)**
+
+$$
+V_A = 2\left(\frac{1}{1+0.08}\right) + 14\left(\frac{1}{1+0.08}\right)^2 \approx £13.9 \text{ million}.
+$$
+
+$$
+V_L = 9\left(\frac{1}{1+0.08}\right)^3 + 9\left(\frac{1}{1+0.08}\right)^4 \approx £13.8 \text{ million}.
+$$
+
+$$
+V_A - V_L = 0.094836 \text{ million} = £94,836.
+$$
+
 ## Spreadsheet
 
 [02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): 
