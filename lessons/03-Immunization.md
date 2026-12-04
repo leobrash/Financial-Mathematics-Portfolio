@@ -34,7 +34,7 @@
 
         - If $r$ is continuously compounded:
 
-          $$\\tau_{\text{eff}} = tau. $$
+          $$\\tau_{\text{eff}} = \tau. $$
 
     - Convexity ($c$): The weighted average of cash flow times squared weighted by the amount of each cash flow.
 
