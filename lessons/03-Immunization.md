@@ -8,9 +8,9 @@
     - The structuring of cash-flows in ways to minimise risk. Known as hedging in investment banking.
     - NPV depends on the prevailing interest rate $r,$ so NPV for a sequence of cashflows is a function of $r$: $NPV(r)$.
     - Zero-order Immunization: A sequence of cash flows is said to be immune to zero order if $NPV(r_0)=0$ where $r_0$ is the prevailing interest rate.
-    - 1st-order Immunization:
+    - First-order Immunization:
         - A sequence of cash flows is said to be immune to first order if $NPV(r_0)=0$ and $NPV'(r_0)=0$ where $r_0$ is the prevailing interest rate.
-        - 1st-order immunization is independent of what rate we use. So a sequence of cashflows are 1st-order immune for a continuously compounded interest rate iff they are 1st-order immune for the annual compounded rate or any other rate.
+        - First-order immunization is independent of what rate we use. So a sequence of cashflows are 1st-order immune for a continuously compounded interest rate iff they are 1st-order immune for the annual compounded rate or any other rate.
     - Reddington Immunization:
         - A sequence of cash flows is said to be Reddington immunized if $NPV(r_0)=0$, $NPV'(r_0)=0$, and $NPV''(r_0)\geq 0$ where $r_0$ is the prevailing interest rate.
         - Reddington immunization is independent of what rates we use. So a sequence of cashflows are Reddington immune for a continuously compounded interest rate iff they are Reddington immune for the annual compounded rate or any other rates.
@@ -18,12 +18,14 @@
     - Separating Assets and Liabilities:
         - Positive cash flows are called assets and negative cash flows are called liabilities.
         - Zero-order immune if $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate.
-        - 1st-order immune if $NPV_+(r_0)=NPV_-(r_0)$ and $NPV_+'(r_0)=NPV_-'(r_0)$ where $r_0$ is the prevailing interest rate.
+        - First-order immune if $NPV_+(r_0)=NPV_-(r_0)$ and $NPV_+'(r_0)=NPV_-'(r_0)$ where $r_0$ is the prevailing interest rate.
         - Reddington immune if $NPV_+(r_0)=NPV_-(r_0)$, $NPV_+'(r_0)=NPV_-'(r_0)$, and $NPV_+''(r_0)\geq NPV_-''(r_0)$ where $r_0$ is the prevailing interest rate.
 
     - Duration ($\tau$): The duration of a sequence of positive cashflows is the weighted average of the payment times, weighted by the NPV of each cash flow.
 
       $$\tau = -\frac{NPV'(r_0)}{NPV(r_0)}$$ where $r_0$ is the prevailing interest rate.
+
+        - Note: If  $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate and $\tau_+ = \tau_-$ then the sequence of cash flows is first-order immunized. 
 
     - Effective Duration ($\tau_{\text{eff}}$):
         - If $r$ is annually compounded then we use:
