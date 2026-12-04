@@ -25,7 +25,7 @@
 
       $$\tau = -\frac{NPV'(r_0)}{NPV(r_0)}$$ where $r_0$ is the prevailing interest rate.
 
-        - Note: If  $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate and $\tau_+ = \tau_-$ then the sequence of cash flows is first-order immunized. 
+        - Note: If  $NPV_+(r_0)=NPV_-(r_0)$ where $r_0$ is the prevailing interest rate and $\tau_+ = \tau_-,$ the sequence of cash flows is first-order immunized. 
 
     - Effective Duration ($\tau_{\text{eff}}$):
         - If $r$ is annually compounded then we use:
