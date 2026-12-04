@@ -13,7 +13,7 @@
         - First-order immunization is independent of what rate we use. So a sequence of cashflows is first-order immune for a continuously compounded interest rate iff they are first-order immune for the annual compounded rate or any other rate.
     - Reddington Immunization:
         - A sequence of cash flows is said to be Reddington immunized if $NPV(r_0)=0$, $NPV'(r_0)=0$, and $NPV''(r_0)\geq 0$ where $r_0$ is the prevailing interest rate.
-        - Reddington immunization is independent of what rates we use. So a sequence of cashflows are Reddington immune for a continuously compounded interest rate iff they are Reddington immune for the annual compounded rate or any other rates.
+        - Reddington immunization is independent of what rates we use. So a sequence of cashflows are Reddington immune for a continuously compounded interest rate iff it is Reddington immune for the annual compounded rate or any other rates.
 
     - Separating Assets and Liabilities:
         - Positive cash flows are called assets and negative cash flows are called liabilities.
