@@ -76,4 +76,4 @@ The discount factor is the price of a zero-coupon bond with face value $F=£1$.
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): 
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): This spreadsheet calculates the fair price of a coupon-paying bond by discounting the future coupon and redemption payments to present value. The user can enter the bond's face value, coupon rate, redemption rate, maturity, interest rate, and select annual, semi-annual, quarterly or monthly coupon payments. The spreadsheet supports 36 payments, so maximum 3 years for monthly payments. It generates the cash flow schedule, calculates the present value of each payment, and displays the total bond price. 
