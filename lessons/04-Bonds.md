@@ -14,9 +14,9 @@
   - **Coupons (C) and Redemption (R):** A bond consists of a fixed stream of payments known as coupons (C), and a final lump sum at expiry, determined by the face value times the redemption rate (R).
     - Coupons are determined by a coupon rate, c.
     - For an annual coupon:
-      $$C=cF$$
+      $$C=cF.$$
     - For a semi-annual coupon:
-      $$C=\frac{c}{2}F$$
+      $$C=\frac{c}{2}.F$$ 
   - Expiry and maturity both refer to the time when the bond ends.
 
 ## Zero Coupon Bonds
@@ -45,6 +45,12 @@
   $$PV=\frac{1}{1+r}C+\frac{1}{(1+r)^2}C+\cdots+\frac{1}{(1+r)^T}C+\frac{1}{(1+r)^T}RF$$
 
 ## My Example
+
+Find the present value of a 2-year bond with a face value of £50,000, with annual coupon payments of 2%. Use the interest rate r = 1.3%.
+
+$$PV=\frac{0.02\times 50000}{1+0.013}+\frac{0.02\times 50000}{(1+0.013)^2}+\frac{50000}{(1+0.013)^2}$$
+
+$$PV=£50,686.58$$
 
 ## Solved exercises
 
