@@ -17,7 +17,7 @@
       $$C=cF$$
     - For a semi-annual coupon:
       $$C=\frac{c}{2}F$$
-    - Expiry and maturity both refer to the time when the bond ends.
+  - Expiry and maturity both refer to the time when the bond ends.
 
 ## Zero Coupon Bonds
 
