@@ -72,7 +72,7 @@ Since the fair value of a zero-coupon bond is:
 
 $$D(T)F$$
 
-The discount factor is the price of a zero-coupon bond with face value \(F=£1\).
+The discount factor is the price of a zero-coupon bond with face value $F=£1$.
 
 ## Spreadsheet
 
