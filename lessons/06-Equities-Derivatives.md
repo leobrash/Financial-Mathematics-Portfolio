@@ -74,7 +74,31 @@ $$
 Suppose that a stock is currently trading at £12, and that the current prices for European call and put options on a stock with maturity $T=10$ and strike $K=30$ are equal to £12.5 and £14.5 respectively. Assuming that interest is continuously-compounded, use put-call parity to deduce the current interest rate.
 
 $$
-C(30,10)-P(30,10)=12-D(10)30 \to 12.5-14.5=12-30e^{-10r} \to -2=12-30e^{-10r} \to -14=-30e^{-10r} \to 0.467=e^{-10r} \to -0.769=-10r \to r=0.0762=7.62\%
+C(30,10)-P(30,10)=12-D(10)30
+$$
+
+$$
+12.5-14.5=12-30e^{-10r}
+$$
+
+$$
+-2=12-30e^{-10r}
+$$
+
+$$
+-14=-30e^{-10r}
+$$
+
+$$
+0.467=e^{-10r}
+$$
+
+$$
+-0.769=-10r
+$$
+
+$$
+r=0.0762=7.62\%
 $$
 
 ## Spreadsheet
