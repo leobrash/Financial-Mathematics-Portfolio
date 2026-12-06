@@ -3,7 +3,54 @@
 [Back to contents](../README.md)
 
 ## Summary
+- Equities are shares of ownership in a company.
+- Derivatives are contracts where value is derived from underlying assets.
 
+### Forward Contracts
+- An agreement between two parties given a forward price $K$ and maturity $T$, where the seller will sell $N$ shares for $K$ at time $T$ to the buyer, who commits to buy $N$ shares for $K$ at time $T$.
+- Fair forward price: $F_T = \frac{S_0}{D(T)}$ where $S_0$ is the spot price and $D(T)$ is the discount factor to time $T$.
+- Payoff for buyer: $\text{Payoff}(S_T) = N(S_T-K)$ where $S_T$ is the price at expiration.
+- Payoff for seller: $\text{Payoff}(S_T) = N(K-S_T).$
+
+### Options
+- A derivative contract that gives the buyer the right, but not the obligation (unlike a forward contract), to buy $N$ shares of a specified asset for a specific strike price $K$ at a future time $T$, known as the expiry.
+
+#### Call Options
+- Gives the owner the right to buy the asset at the strike price.
+- If $S_T < K$, the owner buys at the market price.
+- If $S_T > K$, the owner uses the option contract and buys at the strike price.
+- Payoff:
+$$
+(S_T-K)^+ =
+\begin{cases}
+0 & \text{if } S_T-K \leq 0 \\
+S_T-K & \text{if } S_T-K > 0
+\end{cases}
+$$
+
+#### Put Options
+- Gives the owner the right to sell the asset at the strike price.
+- If $S_T < K$, the owner uses the option contract and sells for the strike price.
+- If $S_T > K$, the owner sells for the market price.
+- Payoff:
+$$
+(K-S_T)^+ =
+\begin{cases}
+0 & \text{if } K-S_T \leq 0 \\
+K-S_T & \text{if } K-S_T > 0
+\end{cases}
+$$
+
+### Model-Independent Pricing
+- $C(K,T)$ is the price of a call option with strike price $K$ at time $T$.
+- $P(K,T)$ is the price of a put option with strike price $K$ at time $T$.
+- Call-Put Parity: $C(K,T)-P(K,T)=S_0-D(T)K.$
+
+### American and European Options
+- **American Option:** Contract that gives the owner the right to buy (call) or sell (put) the asset at the strike price $K$ at expiry $T$ or before.
+  - Never optimal to early exercise an American call option.
+- **European Option:** Contract that gives the owner the right to buy (call) or sell (put) the asset at the strike price $K$ at expiry $T$.
+  
 ## My Example
   
 ## Solved exercises
