@@ -59,15 +59,12 @@ Suppose X ~ LogNormal(0.2,0.3²). Calculate:
 
 ### Exercise 5.1
 
-The interest rate applicable in one year's time for a one year deposit is modelled by the random variable
+The interest rate applicable in one year's time for a one year deposit is modelled by the random variable $R:$
 
-$$
-R =
-\begin{aligned}
-3\% &\quad \text{with probability } 0.3\\
-3.5\% &\quad \text{with probability } 0.7
-\end{aligned}
-$$
+| Interest rate ($R$) | Probability |
+|---|---|
+| $3\%$ | $0.3$ |
+| $3.5\%$ | $0.7$ |
 
 You place a deposit of £P in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
 
