@@ -82,6 +82,7 @@ $$
 
 $$
 E(P(1+R)) = 0.3(1.03P)+0.7(1.035P) = 0.309P+0.7245P = 1.0335P
+$$
 
 ### Exercise 5.2
 Take the same random interest rate $R$ as in Exercise 1,
