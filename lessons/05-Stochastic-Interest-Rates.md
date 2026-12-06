@@ -101,6 +101,66 @@ $$
 $$
 
 ### Exercise 5.2
+Take the same random interest rate $R$ as in Exercise 1,
+
+| Interest rate ($R$) | Probability |
+|---|---|
+| $3\%$ | $0.3$ |
+| $3.5\%$ | $0.7$ |
+
+and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor $\exp(R)$.
+
+**(a)** Find the expected rate $E(R)$.
+
+**(b)** Find $\exp(E(R))$, the growth factor of your deposit using the expected rate.
+
+**(c)** Find $E(\exp(R))$, the expected growth factor.
+
+**(d)** Should $E(\exp(R))$ not be the same as $\exp(E(R))$?
+
+### Solution 5.2
+
+**(a)**
+
+$$
+E(R)=0.3(0.03)+0.7(0.035)
+$$
+
+$$
+=0.009+0.0245
+$$
+
+$$
+=0.0335=3.35\%
+$$
+
+**(b)**
+
+$$
+\exp(E(R))=e^{0.0335}
+$$
+
+$$
+=1.03407
+$$
+
+**(c)**
+
+$$
+E(\exp(R))=0.3e^{0.03}+0.7e^{0.035}
+$$
+
+$$
+=0.3(1.03045)+0.7(1.03562)
+$$
+
+$$
+=1.03407
+$$
+
+**(d)**
+
+No, they should not be the same.
 
 ## Spreadsheet
 
