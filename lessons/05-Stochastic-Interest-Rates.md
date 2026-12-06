@@ -20,7 +20,7 @@
 
     $$(1+f_{t_1,t_2})^{t_2-t_1} = \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}.$$
 
-      - In a FRA Market risk is removed for the company and falls on the bank.
+        - In a FRA Market risk is removed for the company and falls on the bank.
 
   - **Stochastic Rates & Random Variables:**
     - **Continuously Compounded Rates:**
