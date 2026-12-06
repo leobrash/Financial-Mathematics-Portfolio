@@ -3,9 +3,119 @@
 [Back to contents](../README.md)
 
 ## Summary
+- **Stochastic Interest Rates:**
+  - Future interest rates are modelled using random variables due to uncertainty, rather than fixed rates.
+  - **Forward Rate Agreements (FRA):**
+    - **Spot Rates (S):** A spot rate is a rate for future time T and the discount factor D(T) is:
+
+    $$
+    D(T) = \frac{1}{(1+s_T)^T}
+    $$
+
+    - **FRA:** A type of contract that locks in an interest rate.
+      - Counterparty 1 pays P at time t₁ to Counterparty 2.
+      - Counterparty 2 pays P(1+f₍t₁,t₂₎)^(t₂−t₁) at time t₂ to Counterparty 1.
+      - Here, f₍t₁,t₂₎ is the forward rate agreed upon by both counterparties in the contract.
+    - **Fair Forward Rate:** For spot rates at times t₁ and t₂, the fair forward rate is:
+
+    $$
+    (1+f_{t_1,t_2})^{t_2-t_1}
+    =
+    \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}
+    $$
+
+    - Market risk is removed for the company and now falls on the bank.
+
+- **Stochastic Rates & Random Variables:**
+  - **Continuously Compounded Rates:**
+    - A deposit P grows to:
+
+    $$
+    Pe^{R\Delta T}
+    $$
+
+    where t is the future time and R(t,t+ΔT) is the continuously compounded rate valid at time t for maturity t+ΔT.
+
+    - The random variable R(t,t+ΔT) is modelled using a normal distribution:
+
+    $$
+    R(t,t+\Delta T)\sim N(\mu,\sigma^2)
+    $$
+
+    where μ is the expected interest rate and σ is the standard deviation.
+
+  - **Lognormal Distribution:**
+    - The exponential of a normal random variable.
+    - X ~ LogNormal(μ,σ²) means X = exp(Y), with Y ~ N(μ,σ²).
+    - Expectation and variance of a lognormal random variable are:
+
+    $$
+    E(X)=\exp\left(\mu+\frac{\sigma^2}{2}\right)
+    $$
+
+    $$
+    Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1)
+    $$
+
+  - **Rolling Deposits:**
+    - Depositing money for a sequence of 1-year periods where one reinvests the money at the end of each year until time n.
+    - We know the interest rate for year 1, but assume the following unknown rates are normal, independent, and identically distributed.
+    - Given these assumptions, the cash P at time n is:
+
+    $$
+    P_n=Pe^{R_1}e^{R_2+\cdots+R_n}
+    $$
+
+    where R₁ is the interest rate for the first year and R₂,...,Rₙ are future unknown rates modelled by random variables.
+
+    - The expected value is:
+
+    $$
+    E(P_n)=Pe^{R_1}e^{(n-1)\mu+\frac{(n-1)\sigma^2}{2}}
+    $$
+
+    where:
+
+    $$
+    e^{R_2+\cdots+R_n}
+    \sim LogNormal((n-1)\mu,(n-1)\sigma^2)
+    $$
 
 ## My Example
 
+Suppose X ~ LogNormal(0.2,0.3²). Calculate:
+
+  (a) Expectation E(X)
+
+  (b) Variance Var(X)
+
+  (a)
+
+  $$
+  E(X)=e^{\mu+\frac{\sigma^2}{2}}
+  $$
+
+  $$
+  =e^{0.2+\frac{0.3^2}{2}}
+  $$
+
+  $$
+  \approx 1.284
+  $$
+
+  (b)
+
+  $$
+  Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1)
+  $$
+
+  $$
+  =e^{2(0.2)+0.3^2}(e^{0.3^2}-1)
+  $$
+
+  $$
+  \approx 0.169
+  $$
 ## Solved exercises
 
 ### Exercise 5.1
