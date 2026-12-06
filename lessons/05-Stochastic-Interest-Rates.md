@@ -3,7 +3,6 @@
 [Back to contents](../README.md)
 
 ## Summary
-# Stochastic Interest Rates
 - **Stochastic Interest Rates:**
   - Future interest rates are modelled using random variables due to uncertainty, rather than fixed rates.
   - **Forward Rate Agreements (FRA):**
