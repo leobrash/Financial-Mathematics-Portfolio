@@ -75,30 +75,13 @@ You place a deposit of £P in a year's time for one year. Find how much money yo
 **(a)**
 
 $$
-E(P\exp(R))=0.3(Pe^{0.03})+0.7(Pe^{0.035})
-$$
-
-$$
-=P(0.3e^{0.03}+0.7e^{0.035})
-$$
-
-$$
-\approx 1.03407P
+E(P\exp(R)) = 0.3(Pe^{0.03})+0.7(Pe^{0.035}) = P(0.3e^{0.03}+0.7e^{0.035}) \approx 1.03407P
 $$
 
 **(b)**
 
 $$
-E(P(1+R))=0.3(1.03P)+0.7(1.035P)
-$$
-
-$$
-=0.309P+0.7245P
-$$
-
-$$
-=1.0335P
-$$
+E(P(1+R)) = 0.3(1.03P)+0.7(1.035P) = 0.309P+0.7245P = 1.0335P
 
 ### Exercise 5.2
 Take the same random interest rate $R$ as in Exercise 1,
@@ -123,19 +106,19 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 **(a)**
 
 $$
-E(R)=0.3(0.03)+0.7(0.035) =0.009+0.0245 =0.0335=3.35\\%.
+E(R) = 0.3(0.03)+0.7(0.035) = 0.009+0.0245 = 0.0335=3.35\\%.
 $$
 
 **(b)**
 
 $$
-\exp(E(R))=e^{0.0335} =1.03407.
+\exp(E(R)) = e^{0.0335} = 1.03407.
 $$
 
 **(c)**
 
 $$
-E(\exp(R))=0.3e^{0.03}+0.7e^{0.035} =0.3(1.03045)+0.7(1.03562) =1.03407.
+E(\exp(R)) = 0.3e^{0.03}+0.7e^{0.035} = 0.3(1.03045)+0.7(1.03562) = 1.03407.
 $$
 
 **(d)** No, they should not be the same.
