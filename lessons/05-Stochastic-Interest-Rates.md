@@ -3,20 +3,22 @@
 [Back to contents](../README.md)
 
 ## Summary
+# Stochastic Interest Rates
+
 - **Stochastic Interest Rates:**
   - Future interest rates are modelled using random variables due to uncertainty, rather than fixed rates.
   - **Forward Rate Agreements (FRA):**
-    - **Spot Rates (S):** A spot rate is a rate for future time T and the discount factor D(T) is:
+    - **Spot Rates (S):** A spot rate is a rate for future time $T$ and the discount factor $D(T)$ is:
 
     $$
     D(T) = \frac{1}{(1+s_T)^T}
     $$
 
     - **FRA:** A type of contract that locks in an interest rate.
-      - Counterparty 1 pays P at time t₁ to Counterparty 2.
-      - Counterparty 2 pays P(1+f₍t₁,t₂₎)^(t₂−t₁) at time t₂ to Counterparty 1.
-      - Here, f₍t₁,t₂₎ is the forward rate agreed upon by both counterparties in the contract.
-    - **Fair Forward Rate:** For spot rates at times t₁ and t₂, the fair forward rate is:
+      - Counterparty 1 pays $P$ at time $t_1$ to Counterparty 2.
+      - Counterparty 2 pays $P(1+f_{t_1,t_2})^{t_2-t_1}$ at time $t_2$ to Counterparty 1.
+      - Here, $f_{t_1,t_2}$ is the forward rate agreed upon by both counterparties in the contract.
+    - **Fair Forward Rate:** For spot rates at times $t_1$ and $t_2$, the fair forward rate is:
 
     $$
     (1+f_{t_1,t_2})^{t_2-t_1}
@@ -28,25 +30,25 @@
 
 - **Stochastic Rates & Random Variables:**
   - **Continuously Compounded Rates:**
-    - A deposit P grows to:
+    - A deposit $P$ grows to:
 
     $$
     Pe^{R\Delta T}
     $$
 
-    where t is the future time and R(t,t+ΔT) is the continuously compounded rate valid at time t for maturity t+ΔT.
+    where $t$ is the future time and $R(t,t+\Delta T)$ is the continuously compounded rate valid at time $t$ for maturity $t+\Delta T$.
 
-    - The random variable R(t,t+ΔT) is modelled using a normal distribution:
+    - The random variable $R(t,t+\Delta T)$ is modelled using a normal distribution:
 
     $$
     R(t,t+\Delta T)\sim N(\mu,\sigma^2)
     $$
 
-    where μ is the expected interest rate and σ is the standard deviation.
+    where $\mu$ is the expected interest rate and $\sigma$ is the standard deviation.
 
   - **Lognormal Distribution:**
     - The exponential of a normal random variable.
-    - X ~ LogNormal(μ,σ²) means X = exp(Y), with Y ~ N(μ,σ²).
+    - $X\sim LogNormal(\mu,\sigma^2)$ means $X=\exp(Y)$, with $Y\sim N(\mu,\sigma^2)$.
     - Expectation and variance of a lognormal random variable are:
 
     $$
@@ -58,15 +60,15 @@
     $$
 
   - **Rolling Deposits:**
-    - Depositing money for a sequence of 1-year periods where one reinvests the money at the end of each year until time n.
+    - Depositing money for a sequence of 1-year periods where one reinvests the money at the end of each year until time $n$.
     - We know the interest rate for year 1, but assume the following unknown rates are normal, independent, and identically distributed.
-    - Given these assumptions, the cash P at time n is:
+    - Given these assumptions, the cash $P$ at time $n$ is:
 
     $$
     P_n=Pe^{R_1}e^{R_2+\cdots+R_n}
     $$
 
-    where R₁ is the interest rate for the first year and R₂,...,Rₙ are future unknown rates modelled by random variables.
+    where $R_1$ is the interest rate for the first year and $R_2,\ldots,R_n$ are future unknown rates modelled by random variables.
 
     - The expected value is:
 
