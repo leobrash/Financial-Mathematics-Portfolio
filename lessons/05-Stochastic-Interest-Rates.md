@@ -25,11 +25,7 @@
   - **Stochastic Rates & Random Variables:**
     - **Continuously Compounded Rates:**
       - A deposit $P$ grows to $Pe^{R\Delta T}$ where $t$ is the future time and $R(t,t+\Delta T)$ is the continuously compounded rate valid at time $t$ for maturity $t+\Delta T$.
-      - The random variable $R(t,t+\Delta T)$ is modelled using a normal distribution:
-
-    $$R(t,t+\Delta T)\sim N(\mu,\sigma^2)$$
-
-    where $\mu$ is the expected interest rate and $\sigma$ is the standard deviation.
+      - The random variable $R(t,t+\Delta T)$ is modelled using the normal distribution $R(t,t+\Delta T)\sim N(\mu,\sigma^2)$ where $\mu$ is the expected interest rate and $\sigma$ is the standard deviation.
 
     - **Lognormal Distribution:**
       - The exponential of a normal random variable.
