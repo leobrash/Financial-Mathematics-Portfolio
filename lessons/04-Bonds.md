@@ -3,11 +3,7 @@
 [Back to contents](../README.md)
 
 ## Summary
-
-# Bonds
-
 - Bonds are contracts issued by a government or company in order to raise capital. A bondholder purchases a bond from a bond issuer and is paid back over time.
-
 - Components of a bond:
   - **Principal (P):** The cost of the bond.
   - **Face Value (F):** The amount being loaned.
@@ -18,30 +14,18 @@
     - For a semi-annual coupon:
       $$C=\frac{c}{2}.F$$ 
   - Expiry and maturity both refer to the time when the bond ends.
-
 ## Zero Coupon Bonds
-
 - A bond that has no coupons. It pays an amount F at a future time T and nothing beforehand.
 - The fair value of a zero-coupon bond paying F at time T is:
-
   $$D(T)F$$
-
 - The present value of a zero-coupon bond is:
-
   $$\frac{1}{(1+r)^T}$$
-
 ## Bonds with Coupons
-
 - **Value of a bond:** The bond yield is the annualised return of the bond.
-
   $$\frac{1}{T}\left(\frac{F-P}{P}\right)$$
-
 - **Fair Price:**
-
   $$\sum_{i=1}^{n}D(t_i)C_i+D(t_n)RF$$
-
 - **Present Value:**
-
   $$PV=\frac{1}{1+r}C+\frac{1}{(1+r)^2}C+\cdots+\frac{1}{(1+r)^T}C+\frac{1}{(1+r)^T}RF$$
 
 ## My Example
