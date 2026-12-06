@@ -16,11 +16,11 @@
       - Counterparty 1 pays $P$ at time $t_1$ to Counterparty 2.
       - Counterparty 2 pays $P(1+f_{t_1,t_2})^{t_2-t_1}$ at time $t_2$ to Counterparty 1.
       - Here, $f_{t_1,t_2}$ is the forward rate agreed upon by both counterparties in the contract.
-    - **Fair Forward Rate:** For spot rates at times $t_1$ and $t_2$, the fair forward rate is:
+      - Fair Forward Rate: For spot rates at times $t_1$ and $t_2$, the fair forward rate is:
 
-    $$(1+f_{t_1,t_2})^{t_2-t_1} = \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}$$
+    $$(1+f_{t_1,t_2})^{t_2-t_1} = \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}.$$
 
-    - Market risk is removed for the company and now falls on the bank.
+      - Market risk is removed for the company and now falls on the bank.
 
 - **Stochastic Rates & Random Variables:**
   - **Continuously Compounded Rates:**
