@@ -103,5 +103,5 @@ $$
 
 ## Spreadsheet
 
-[06-Equities-Derivatives.xlsx](../spreadsheets/06-Equities-Derivatives.xlsx): 
+[06-Equities-Derivatives.xlsx](../spreadsheets/06-Equities-Derivatives.xlsx): This spreadsheet calculates and compares the payoffs and profits of call and put options across different possible share prices at expiry. The user can enter the current share price, strike price, call and put option premiums, and number of shares. They can also adjust the possible share prices at expiry to explore different scenarios. The spreadsheet automatically calculates the payoff and profit for each option at every specified expiry price and displays the results in a chart. 
 
