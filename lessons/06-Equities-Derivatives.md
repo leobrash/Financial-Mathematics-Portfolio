@@ -19,27 +19,21 @@
 - Gives the owner the right to buy the asset at the strike price.
 - If $S_T < K$, the owner buys at the market price.
 - If $S_T > K$, the owner uses the option contract and buys at the strike price.
-- Payoff:
-$$
-(S_T-K)^+ =
-\begin{cases}
-0 & \text{if } S_T-K \leq 0 \\
-S_T-K & \text{if } S_T-K > 0
-\end{cases}
-$$
+- Payoff: $(S_T-K)^+$
+  | Condition | Payoff |
+|---|---|
+| $S_T-K \leq 0$ | $0$ |
+| $S_T-K > 0$ | $S_T-K$ |
 
 #### Put Options
 - Gives the owner the right to sell the asset at the strike price.
 - If $S_T < K$, the owner uses the option contract and sells for the strike price.
 - If $S_T > K$, the owner sells for the market price.
-- Payoff:
-$$
-(K-S_T)^+ =
-\begin{cases}
-0 & \text{if } K-S_T \leq 0 \\
-K-S_T & \text{if } K-S_T > 0
-\end{cases}
-$$
+- Payoff: $(K-S_T)^+$
+  | Condition | Payoff |
+|---|---|
+| $K-S_T \leq 0$ | $0$ |
+| $K-S_T > 0$ | $K-S_T$ |
 
 ### Model-Independent Pricing
 - $C(K,T)$ is the price of a call option with strike price $K$ at time $T$.
