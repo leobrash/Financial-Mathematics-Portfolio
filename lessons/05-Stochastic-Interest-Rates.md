@@ -8,7 +8,7 @@
 - **Stochastic Interest Rates:**
   - Future interest rates are modelled using random variables due to uncertainty, rather than fixed rates.
   - **Forward Rate Agreements (FRA):**
-    - **Spot Rates (S):** A spot rate is a rate for future time $T$ and the discount factor $D(T)$ is:
+    - **Spot Rates (S):** A spot rate is a rate for future time $T$ with discount factor
 
     $$D(T) = \frac{1}{(1+s_T)^T}$$
 
