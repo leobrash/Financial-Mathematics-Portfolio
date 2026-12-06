@@ -14,5 +14,5 @@
 
 ## Spreadsheet
 
-[05-Stochastic-Interest-Rates.xlsx](../spreadsheets/06-Equities-Derivatives.xlsx): 
+[06-Equities-Derivatives.xlsx](../spreadsheets/06-Equities-Derivatives.xlsx): 
 
