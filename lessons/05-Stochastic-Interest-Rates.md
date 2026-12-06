@@ -122,4 +122,4 @@ $$
 
 ## Spreadsheet
 
-[05-Stochastic-Interest-Rates.xlsx](../spreadsheets/05-Stochastic-Interest-Rates.xlsx): 
+[05-Stochastic-Interest-Rates.xlsx](../spreadsheets/05-Stochastic-Interest-Rates.xlsx): This spreadsheet compares the expected value of an investment with the possible outcomes when interest rates are uncertain. The user can enter an initial investment and number of years in cells B3 and B4, alongside two possible continuously compounded interest rates and their probabilities in cells B4, B5, C4, and C5. The spreadsheet calculates the expected interest rate, final investment value under both outcomes, and the expected value of the investment. It also calculates the standard deviation of the possible outcomes. It finally compares the expected investment value with the value calculated using the expected interest rate. 
