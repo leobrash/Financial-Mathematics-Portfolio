@@ -16,21 +16,16 @@
       - Fair Forward Rate: For spot rates at times $t_1$ and $t_2$, the fair forward rate is
     $$(1+f_{t_1,t_2})^{t_2-t_1} = \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}.$$
       - In a FRA Market risk is removed for the company and falls on the bank.
-
   - **Stochastic Rates & Random Variables:**
     - **Continuously Compounded Rates:**
       - A deposit $P$ grows to $Pe^{R\Delta T}$ where $t$ is the future time and $R(t,t+\Delta T)$ is the continuously compounded rate valid at time $t$ for maturity $t+\Delta T$.
       - The random variable $R(t,t+\Delta T)$ is modelled using the normal distribution $R(t,t+\Delta T)\sim N(\mu,\sigma^2)$ where $\mu$ is the expected interest rate and $\sigma$ is the standard deviation.
-
     - **Lognormal Distribution:**
       - The exponential of a normal random variable.
       - $X\sim LogNormal(\mu,\sigma^2)$ means $X=\exp(Y)$, with $Y\sim N(\mu,\sigma^2)$.
       - Expectation and variance of a lognormal random variable are:
-
     $$E(X)=\exp\left(\mu+\frac{\sigma^2}{2}\right),$$
-
     $$Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1).$$
-
     - **Rolling Deposits:**
       - Depositing money for a sequence of 1-year periods where one reinvests the money at the end of each year until time $n$.
       - We know the interest rate for year 1, but assume the following unknown rates are normal, independent, and identically distributed.
