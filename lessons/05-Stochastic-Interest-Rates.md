@@ -41,19 +41,15 @@ Suppose X ~ LogNormal(0.2,0.3²). Calculate:
 
   (a)
 
-  $$E(X)=e^{\mu+\frac{\sigma^2}{2}}$$
-
-  $$=e^{0.2+\frac{0.3^2}{2}}$$
-
-  $$\approx 1.284$$
+  $$
+  E(X) = e^{\mu+\frac{\sigma^2}{2}} = e^{0.2+\frac{0.3^2}{2}} \approx 1.284
+  $$
 
   (b)
 
-  $$Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1)$$
-
-  $$=e^{2(0.2)+0.3^2}(e^{0.3^2}-1)$$
-
-  $$\approx 0.169$$
+  $$
+  Var(X) = e^{2\mu+\sigma^2}(e^{\sigma^2}-1) = e^{2(0.2)+0.3^2}(e^{0.3^2}-1) \approx 0.169 
+  $$
   
 ## Solved exercises
 
