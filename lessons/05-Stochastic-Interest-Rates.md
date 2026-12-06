@@ -32,26 +32,15 @@
       - $X\sim LogNormal(\mu,\sigma^2)$ means $X=\exp(Y)$, with $Y\sim N(\mu,\sigma^2)$.
       - Expectation and variance of a lognormal random variable are:
 
-    $$E(X)=\exp\left(\mu+\frac{\sigma^2}{2}\right)$$
+    $$E(X)=\exp\left(\mu+\frac{\sigma^2}{2}\right),$$
 
-    $$Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1)$$
+    $$Var(X)=e^{2\mu+\sigma^2}(e^{\sigma^2}-1).$$
 
     - **Rolling Deposits:**
       - Depositing money for a sequence of 1-year periods where one reinvests the money at the end of each year until time $n$.
       - We know the interest rate for year 1, but assume the following unknown rates are normal, independent, and identically distributed.
-      - Given these assumptions, the cash $P$ at time $n$ is:
-
-    $$P_n=Pe^{R_1}e^{R_2+\cdots+R_n}$$
-
-    where $R_1$ is the interest rate for the first year and $R_2,\ldots,R_n$ are future unknown rates modelled by random variables.
-
-      - The expected value is:
-
-    $$E(P_n)=Pe^{R_1}e^{(n-1)\mu+\frac{(n-1)\sigma^2}{2}}$$
-
-      where
-
-    $$e^{R_2+\cdots+R_n} \sim LogNormal((n-1)\mu,(n-1)\sigma^2)$$
+      - Given these assumptions, the cash $P$ at time $n$ is $P_n=Pe^{R_1}e^{R_2+\cdots+R_n}$ where $R_1$ is the interest rate for the first year and $R_2,\ldots,R_n$ are future unknown rates modelled by random variables.
+      - The expected value is $E(P_n)=Pe^{R_1}e^{(n-1)\mu+\frac{(n-1)\sigma^2}{2}}$ where $e^{R_2+\cdots+R_n} \sim LogNormal((n-1)\mu,(n-1)\sigma^2).$
 
 ## My Example
 
