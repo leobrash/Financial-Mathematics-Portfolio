@@ -59,6 +59,50 @@ Suppose X ~ LogNormal(0.2,0.3²). Calculate:
 
 ### Exercise 5.1
 
+The interest rate applicable in one year's time for a one year deposit is modelled by the random variable
+
+$$
+R =
+\begin{cases}
+3\% & \text{with probability } 0.3\\
+3.5\% & \text{with probability } 0.7
+\end{cases}
+$$
+
+You place a deposit of £P in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
+
+**(a)** $R$ is the continuously compounded rate, so that cash grows by a factor of $\exp(R)$.
+
+**(b)** $R$ is the effective (spot) rate, so that cash grows by a factor of $1+R$.
+
+**(a)**
+
+$$
+E(P\exp(R))=0.3(Pe^{0.03})+0.7(Pe^{0.035})
+$$
+
+$$
+=P(0.3e^{0.03}+0.7e^{0.035})
+$$
+
+$$
+\approx 1.03407P
+$$
+
+**(b)**
+
+$$
+E(P(1+R))=0.3(1.03P)+0.7(1.035P)
+$$
+
+$$
+=0.309P+0.7245P
+$$
+
+$$
+=1.0335P
+$$
+
 ### Exercise 5.2
 
 ## Spreadsheet
