@@ -58,8 +58,24 @@ $$
 ## Solved exercises
 
 ### Exercise 6.3
+Write down an expression of ‘put-call parity’ if interest is continuously-compounded.
+
+$$
+C(K,T)-P(K,T)=S(0)-D(T)K
+$$
+
+given $D(T)=e^{-rT}$
+
+$$
+C(K,T)-P(K,T)=S(0)-Ke^{-rT}
+$$
 
 ### Exercise 6.4
+Suppose that a stock is currently trading at £12, and that the current prices for European call and put options on a stock with maturity $T=10$ and strike $K=30$ are equal to £12.5 and £14.5 respectively. Assuming that interest is continuously-compounded, use put-call parity to deduce the current interest rate.
+
+$$
+C(30,10)-P(30,10)=12-D(10)30 \to 12.5-14.5=12-30e^{-10r} \to -2=12-30e^{-10r} \to -14=-30e^{-10r} \to 0.467=e^{-10r} \to -0.769=-10r \to r=0.0762=7.62\%
+$$
 
 ## Spreadsheet
 
