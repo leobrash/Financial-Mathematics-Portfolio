@@ -10,7 +10,7 @@
   - **Forward Rate Agreements (FRA):**
     - **Spot Rates ($s_T$):** A spot rate is a rate for future time $T$ with discount factor
 
-    $$D(T) = \frac{1}{(1+s_T)^T}$$
+    $$D(T) = \frac{1}{(1+s_T)^T}.$$
 
     - **FRA:** A type of contract that locks in an interest rate in the future.
       - Counterparty 1 pays $P$ at time $t_1$ to Counterparty 2.
