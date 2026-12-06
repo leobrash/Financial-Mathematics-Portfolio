@@ -48,6 +48,12 @@
 - **European Option:** Contract that gives the owner the right to buy (call) or sell (put) the asset at the strike price $K$ at expiry $T$.
   
 ## My Example
+
+A share currently has a spot price of £100. The annual interest rate is 5% with quarterly compounding. Find the fair forward price for a contract with maturity of 6 months.
+
+$$
+F_T = \frac{S_0}{D(T)} = 100\left(1+\frac{0.05}{4}\right)^2 = £102.52.
+$$
   
 ## Solved exercises
 
