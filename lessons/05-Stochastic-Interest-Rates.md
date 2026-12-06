@@ -4,22 +4,17 @@
 
 ## Summary
 # Stochastic Interest Rates
-
 - **Stochastic Interest Rates:**
   - Future interest rates are modelled using random variables due to uncertainty, rather than fixed rates.
   - **Forward Rate Agreements (FRA):**
     - **Spot Rates ($s_T$):** A spot rate is a rate for future time $T$ with discount factor
-
     $$D(T) = \frac{1}{(1+s_T)^T}.$$
-
     - **FRA:** A type of contract that locks in an interest rate in the future.
       - Counterparty 1 pays $P$ at time $t_1$ to Counterparty 2.
       - Counterparty 2 pays $P(1+f_{t_1,t_2})^{t_2-t_1}$ at time $t_2$ to Counterparty 1.
       - Here, $f_{t_1,t_2}$ is the forward rate agreed upon by both counterparties in the contract.
       - Fair Forward Rate: For spot rates at times $t_1$ and $t_2$, the fair forward rate is
-
     $$(1+f_{t_1,t_2})^{t_2-t_1} = \frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}.$$
-
       - In a FRA Market risk is removed for the company and falls on the bank.
 
   - **Stochastic Rates & Random Variables:**
