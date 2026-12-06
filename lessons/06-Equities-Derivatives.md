@@ -21,7 +21,7 @@
 - If $S_T > K$, the owner uses the option contract and buys at the strike price.
 - Payoff: $(S_T-K)^+$
   
-  | Condition | Payoff |
+| Condition | Payoff |
 |---|---|
 | $S_T-K \leq 0$ | $0$ |
 | $S_T-K > 0$ | $S_T-K$ |
@@ -31,8 +31,8 @@
 - If $S_T < K$, the owner uses the option contract and sells for the strike price.
 - If $S_T > K$, the owner sells for the market price.
 - Payoff: $(K-S_T)^+$
-  
-  | Condition | Payoff |
+
+| Condition | Payoff |
 |---|---|
 | $K-S_T \leq 0$ | $0$ |
 | $K-S_T > 0$ | $K-S_T$ |
