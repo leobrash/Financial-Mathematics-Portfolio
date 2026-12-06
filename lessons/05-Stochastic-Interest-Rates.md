@@ -98,8 +98,6 @@ and treat it as a continuously compounded annual rate, so that over one year a d
 
 **(d)** Should $E(\exp(R))$ not be the same as $\exp(E(R))$?
 
-### Solution 5.2
-
 **(a)**
 
 $$
