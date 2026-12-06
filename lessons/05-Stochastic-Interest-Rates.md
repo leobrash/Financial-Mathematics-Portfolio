@@ -158,9 +158,7 @@ $$
 =1.03407
 $$
 
-**(d)**
-
-No, they should not be the same.
+**(d)** No, they should not be the same.
 
 ## Spreadsheet
 
