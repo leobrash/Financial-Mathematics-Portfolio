@@ -19,7 +19,7 @@
 - Gives the owner the right to buy the asset at the strike price.
 - If $S_T < K$, the owner buys at the market price.
 - If $S_T > K$, the owner uses the option contract and buys at the strike price.
-- Payoff: $(S_T-K)^+$
+- Payoff: $(S_T-K)^+ =$
   
 | Condition | Payoff |
 |---|---|
@@ -30,7 +30,7 @@
 - Gives the owner the right to sell the asset at the strike price.
 - If $S_T < K$, the owner uses the option contract and sells for the strike price.
 - If $S_T > K$, the owner sells for the market price.
-- Payoff: $(K-S_T)^+$
+- Payoff: $(K-S_T)^+ =$
 
 | Condition | Payoff |
 |---|---|
