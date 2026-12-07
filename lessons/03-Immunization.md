@@ -3,7 +3,6 @@
 [Back to contents](../README.md)
 
 ## Summary
-
 - Immunization:
     - The structuring of cash-flows in ways to minimise risk. Known as hedging in investment banking.
     - NPV depends on the prevailing interest rate $r,$ so NPV for a sequence of cashflows is a function of $r$: $NPV(r)$.
